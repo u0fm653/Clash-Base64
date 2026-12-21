@@ -67,7 +67,7 @@ proxies:
   type: ss
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -83,7 +83,7 @@ proxies:
   cipher: auto
   name: 🇫🇷 法国 | FRA
   port: 1270
-  server: 178.93.91.8
+  server: 178.93.91.17
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -95,7 +95,7 @@ proxies:
   name: '🇫🇷 法国 | FRA #1'
   network: tcp
   port: 1270
-  server: 178.93.91.8
+  server: 178.93.91.17
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
