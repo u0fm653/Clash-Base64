@@ -131,12 +131,22 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: 🇷🇺248987 | ⚡️Telegram = t.me/S...
+  name: '@V2rayNPVTConfig'
   obfs: salamander
   obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
   password: '1798449136'
   port: 443
   server: 84.38.185.57
+  sni: us3.lumacache.com
+  tls: false
+  type: hysteria2
+- name: '@meliproxyy'
+  obfs: salamander
+  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
+  password: '1798449136'
+  port: 443
+  server: 84.38.185.57
+  skip-cert-verify: true
   sni: us3.lumacache.com
   tls: false
   type: hysteria2
@@ -148,9 +158,23 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
+- name: 🇺🇸249344 | ⚡️Telegram = t.me/S...
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  sni: hysteria2.local,us
+  tls: false
+  type: hysteria2
+- name: 🇳🇱249345 | ⚡️Telegram = t.me/S...
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  port: 37447
+  server: 31.56.184.37
+  sni: sin.wolfrzb.com
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
-  name: '@meliproxyy'
+  name: '@meliproxyy #1'
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
@@ -196,16 +220,6 @@ proxies:
   server: 179.61.132.96
   skip-cert-verify: true
   sni: 179.61.132.96
-  tls: false
-  type: hysteria2
-- name: '@vmesskhodam'
-  obfs: salamander
-  obfs-password: jf1hn2edhv06cp6p
-  password: StableInternet
-  port: 37842
-  server: us-super.accuratenetworkchecker.ir
-  skip-cert-verify: false
-  sni: us.accuratenetworkchecker.ir
   tls: false
   type: hysteria2
 - name: '@prrofile_purple | ViP ⚡'
@@ -278,13 +292,14 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@VPsave #1'
+- name: 🇺🇸US-🚀@VPNine1
   obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
-  password: aa1277571258a76e3274aa6bb30e38aa
+  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
+  password: Vpndanger
   port: 443
-  server: 48.102.166.185
-  skip-cert-verify: false
+  server: 45.38.19.76
+  skip-cert-verify: true
+  sni: dl.google.com
   tls: false
   type: hysteria2
 - name: '@KAFING_2'
@@ -307,16 +322,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '@OutlineReleasedKey #2'
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #3'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -472,6 +478,16 @@ proxies:
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 🇺🇸249181 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
+  password: vpndanger
+  port: 443
+  server: 45.38.19.76
+  skip-cert-verify: true
+  sni: dl.google.com
   tls: false
   type: hysteria2
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
