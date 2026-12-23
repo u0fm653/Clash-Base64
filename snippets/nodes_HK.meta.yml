@@ -53,3 +53,11 @@ proxies:
   server: 34.96.238.40
   skip-cert-verify: true
   type: http
+- auth: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+  name: '🇭🇰 香港 | HKG #1'
+  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+  port: 8402
+  server: 103.73.67.112
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
