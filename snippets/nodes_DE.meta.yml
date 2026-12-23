@@ -1,22 +1,9 @@
 proxies:
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
-  network: grpc
-  port: 8443
-  server: 179.236.128.7
-  servername: cli3495.de2-vk6.wcloud.su
-  tls: true
-  type: vless
-  uuid: 0d8c7fde-f845-4cdf-b585-51e007998fd9
 - cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
+  name: '🇩🇪 德国 | DEU #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.180
+  server: 151.242.31.108
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
@@ -233,81 +220,119 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '🇩🇪 德国 | DEU #2'
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #3'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 67h2o3erm0t9imsj
+  name: 🇩🇪 德国 | DEU
+  network: grpc
   port: 443
-  server: 18.169.167.139
+  server: 187.55.160.223
+  servername: thistle-reach.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
+- encryption: mlkem768x25519plus.native.0rtt.ZLVeuMhnwItZYyfnhekxRamAfj2RB1rm4o3zD1bz-D8
+  name: 🇩🇪 德国 | DEU 4
+  network: ws
+  port: 2052
+  server: img.tworiverssoftware.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: domainpunch.com
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt.5KN6aou956FeA6iEHSX1zYgtzrU9Et_CuQ1aquSdoyM
+  name: 🇩🇪 德国 | DEU 5
+  network: xhttp
+  port: 2086
+  server: img.tworiverssoftware.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  xhttp-opts:
+    host: cloud2.stoewer.me
+    mode: auto
+    path: /
+    x-padding-bytes: 100-1000
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: yjeyys0xs3d98qcd
+  name: 🇩🇪 德国 | DEU 9
+  network: grpc
+  packet-encoding: xudp
+  port: 443
+  server: 187.55.160.57
+  servername: dune-vale.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #8'
+  password: kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=
+  port: 443
+  server: 108.133.99.62
   type: ss
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt._Zo03aaONr2LOzZ6t2shWuu_gFbn8-sS5Xeyb7pXYAY
+  name: 🇩🇪 德国 | DEU 11
+  network: ws
+  port: 2095
+  server: img.tworiverssoftware.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: zhiyoupacking.com
+    path: /
+    v2ray-http-upgrade: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 4
-  port: 11371
-  server: 64.204.147.42
+  name: 🇩🇪 德国 | DEU 12
+  port: 1270
+  server: 64.204.147.71
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  name: '🇩🇪 德国 | DEU #7'
-  network: xhttp
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #1'
+  network: grpc
   port: 443
-  server: vpnosiris-id-2.avngshop.ir
-  servername: office.net
+  server: 187.55.160.223
+  servername: thistle-reach.cdn.cachefleet.com
   tls: true
   type: vless
-  udp: true
-  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
-  xhttp-opts:
-    host: ulvqimer.global.ssl.fastly.net
-    mode: auto
-    path: /
-    sc-max-each-post-bytes: 32768
-    sc-min-posts-interval-ms: 5
-    x-padding-bytes: 32-256
-- alpn:
-  - h3
-  auth: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
-  name: 🇩🇪 德国 | DEU 9
-  password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
+  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #7'
+  network: grpc
   port: 443
-  server: 92.42.102.225
-  skip-cert-verify: true
-  sni: fn.acekai.ru
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #10'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.108
-  type: ss
+  server: 187.55.160.57
+  servername: dune-vale.cdn.cachefleet.com
+  tls: true
+  type: vless
+  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #4'
+  name: '🇩🇪 德国 | DEU #9'
   network: tcp
-  port: 11371
-  server: 64.204.147.42
+  port: 1270
+  server: 64.204.147.71
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '🇩🇪 德国 | DEU #9'
-  password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
-  port: 443
-  server: 92.42.102.225
-  skip-cert-verify: true
-  sni: fn.acekai.ru
-  tls: false
-  type: hysteria2
