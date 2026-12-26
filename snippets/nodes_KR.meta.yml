@@ -17,7 +17,3 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
-- name: 🇰🇷KR_1|1.3MB/s
-  port: 1080
-  server: 183.106.215.208
-  type: socks5

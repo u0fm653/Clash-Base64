@@ -125,9 +125,17 @@ proxies:
   port: 5555
   server: 8.216.17.189
   type: ss
-- name: 🇯🇵JP_1|4.5MB/s
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
+- name: 🇯🇵JP_1|2.6MB/s
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  type: socks5
+  username: x0dM1dTw
+- name: JP_speednode_0046
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true

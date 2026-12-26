@@ -108,8 +108,10 @@ proxies:
   protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
+  sni: bing.com
   type: hysteria
   up: 11
+  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
