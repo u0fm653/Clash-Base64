@@ -27,27 +27,19 @@ proxies:
   server: 34.150.88.71
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_1|4.5MB/s
-  network: ws
-  port: 16632
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_2|4.4MB/s
-  network: ws
-  port: 16622
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_1|1.1MB/s
+  password: lengyue!
+  port: 8313
+  server: vpn.ruby-chatgpt.cn
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_2|1.9MB/s
+  password: FZh5icSzB5JbuesNccpBP7LL
+  port: 8388
+  server: vpn.ruby-chatgpt.cn
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
