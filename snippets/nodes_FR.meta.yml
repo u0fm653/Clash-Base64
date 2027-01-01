@@ -19,7 +19,7 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -32,22 +32,40 @@ proxies:
       Host: ov-france1.09vpn.com
     path: /vless/
 - cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  name: '🇫🇷 法国 | FRA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.99
+  server: 79.127.134.243
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 38.109.228.99
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.109.228.149
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
   password: rvwD6ST56X0IqCVxinkkz7
   port: 22
   server: 54.36.209.221
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.87
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
@@ -105,7 +123,7 @@ proxies:
   type: ss
 - alpn:
   - http/1.1
-  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -117,13 +135,13 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 🇫🇷 法国 | FRA 3
-  password: dongtaiwang.com
-  port: 55001
-  server: ip5.934618.xyz
+- name: FR_speednode_0009
+  port: 443
+  server: 82.66.235.221
   skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
+  tls: true
+  type: http
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇫🇷 法国 | FRA
@@ -145,12 +163,13 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇫🇷 法国 | FRA #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.134.243
-  type: ss
+- name: 🇫🇷 法国 | FRA 3
+  password: dongtaiwang.com
+  port: 55001
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
 - alterId: 0
   cipher: auto
   name: '🇫🇷 法国 | FRA #1'
@@ -169,13 +188,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: FR_speednode_0009
-  port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: FR_speednode_0010
   password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
   port: 443
