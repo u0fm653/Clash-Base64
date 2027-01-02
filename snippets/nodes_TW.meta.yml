@@ -1,1 +1,31 @@
-proxies: []
+proxies:
+- name: 🇹🇼TW_2|2.4MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇹🇼 🇨🇳 台湾 | TWN
+  network: ws
+  password: 3894ad18-8878-455b-87db-40118bd3fff7
+  port: 443
+  server: cf.syjc.xyz
+  skip-cert-verify: true
+  sni: relax-stationery-computer-craig.trycloudflare.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: relax-stationery-computer-craig.trycloudflare.com
+    path: /?ed=2048
+- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  password: 3894ad18-8878-455b-87db-40118bd3fff7
+  port: 443
+  server: cf.syjc.xyz
+  skip-cert-verify: true
+  sni: relax-stationery-computer-craig.trycloudflare.com
+  type: trojan
